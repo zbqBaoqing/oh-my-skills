@@ -6,7 +6,13 @@
 
 仅在 Codex 中安装 [codex/skills/flashcat-product-designer](codex/skills/flashcat-product-designer/) 目录，保留其中的 `agents/openai.yaml`。在 Codex 中输入 `$flashcat-product-designer` 即可使用。技能引用的设计工具和协作技能需按需另行安装。
 
-AGY（Antigravity）已有同名插件，请沿用 AGY 版，避免将 Codex 版装入共享技能目录。
+AGY（Antigravity）已有同名插件，请沿用下方 AGY 版，避免将 Codex 版装入共享技能目录。
+
+## AGY (Antigravity)
+
+[Flashcat Product Designer](agy/plugins/flashcat-product-designer/skills/flashcat-product-designer/SKILL.md) 是面向 Antigravity（AGY）的插件版技能，用于 Flashcat 和夜莺的产品设计、交互原型与体验评审，并适配了 AGY 本地浏览器、内置生图与本地原型流程。设计定稿后推荐通过 `/plan /grill-me` 推进后端开发计划；设计定稿或代码开发验证完成后，会主动提醒按需使用 `/agent-collab` 交由 Codex 做 Code Review，或交由 AGY/Codex 接手实现代码、多仓分工与联调验收。
+
+仅在 AGY 插件目录 `~/.gemini/config/plugins/flashcat-product-designer/` 中安装 [agy/plugins/flashcat-product-designer](agy/plugins/flashcat-product-designer/)，保留其中的 `plugin.json` 与 `skills/flashcat-product-designer/SKILL.md`。技能引用的同级配套技能（如 `cat-ui-rule`、`cat-table`、`create-prd` 等）、`vendor/` 设计工具以及 `/agent-collab` 需按需另行安装，不要与 Codex 版混装到同一共享技能目录。
 
 ## Codex 与 AGY 共享技能
 
