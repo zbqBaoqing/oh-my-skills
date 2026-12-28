@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flashcat Product Designer"
+  short_description: "从业务需求到可交互原型，评审产品流程并对齐 Flashcat 设计规范"
+  default_prompt: "使用 $flashcat-product-designer 设计一个 Flashcat 产品功能，先梳理用户任务，再给出可比较的界面方案。"
